@@ -1,0 +1,19 @@
+# CMake out-of-source build directories (Rider's default is cmake-build-<profile>)
+/cmake-build-*/
+build/
+**/build/
+
+# JetBrains Rider / IntelliJ project files (local IDE state, not shared)
+.idea/
+
+# Compiler/linker artifacts, in case of accidental in-source builds
+*.obj
+*.ilk
+*.pdb
+*.exe
+*.exp
+*.lib
+
+# Windows junk
+Thumbs.db
+desktop.ini

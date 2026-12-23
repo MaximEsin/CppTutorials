@@ -29,4 +29,5 @@ add_executable(Tutorial25 Tutorial25/Source.cpp)
 add_executable(Tutorial26 Tutorial26/Source.cpp)
 add_executable(Tutorial27 Tutorial27/Source.cpp)
 add_executable(Tutorial28 Tutorial28/Source.cpp)
+add_executable(Tutorial29 Tutorial29/Source.cpp)
 
